@@ -1,0 +1,11 @@
+{
+  "skin_score": 73,
+  "findings": {
+    "acne": { "level": "moderate", "confidence": 0.82 },
+    "redness": { "level": "moderate", "confidence": 0.76 },
+    "oiliness": { "level": "moderate", "confidence": 0.88 }
+  },
+  "preferred_ingredients": ["niacinamide", "zinc"],
+  "avoid_ingredients": ["paraben"],
+  "disclaimer": "Bu sonuç tıbbi tanı değildir."
+}
