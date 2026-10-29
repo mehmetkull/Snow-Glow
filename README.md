@@ -19,7 +19,9 @@
 
 SnowGlow, yüz fotoğrafı ve isteğe bağlı cilt profili girdilerini bir araya getirerek kozmetik bakım ihtiyaçlarını anlaşılır bir kullanıcı deneyimine dönüştüren çapraz platform bir mobil uygulamadır. Sistem; görüntü kalitesi kontrolü, yapay zekâ destekli gözlem, açıklanabilir cilt skoru ve içerik odaklı ürün eşleştirmeyi tek akışta sunar.
 
-<sub><strong>English summary:</strong> SnowGlow is a cross-platform, AI-assisted skincare application that combines facial image analysis with a user-provided skin profile. It delivers explainable cosmetic observations, a transparent skin score, and ingredient-focused product guidance.</sub>
+| **English summary** |
+| :--- |
+| SnowGlow is a cross-platform, AI-assisted skincare application that combines facial image analysis with a user-provided skin profile. It delivers explainable cosmetic observations, a transparent skin score, and ingredient-focused product guidance. |
 
 > [!IMPORTANT]
 > SnowGlow tıbbi tanı koymaz ve dermatolojik muayenenin yerini almaz. Üretilen sonuçlar yalnızca kozmetik bakım konusunda bilgilendirme ve karar desteği amacı taşır.
